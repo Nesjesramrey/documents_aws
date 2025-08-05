@@ -1,0 +1,55 @@
+{
+  "timestamp": "2025-08-04T20:17:53.316872",
+  "start_time": "2025-08-04T20:17:50.868192",
+  "end_time": "2025-08-04T20:17:53.316872",
+  "total_duration": 2.446681022644043,
+  "overall_status": "PASSED",
+  "summary": {
+    "total_tests": 0,
+    "passed": 0,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "success_rate": 0
+  },
+  "test_suites": {
+    "Unit Tests": {
+      "status": "unknown",
+      "tests_run": 0,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "duration": 0.8351120948791504,
+      "return_code": 4,
+      "stdout": "",
+      "stderr": "ERROR: usage: __main__.py [options] [file_or_dir] [file_or_dir] [...]\n__main__.py: error: unrecognized arguments: --json-report --json-report-file=C:\\Users\\USUARIO\\Documents\\work\\document-procesing/test_reports/unit_tests_report.json\n  inifile: C:\\Users\\USUARIO\\Documents\\work\\document-procesing\\pytest.ini\n  rootdir: C:\\Users\\USUARIO\\Documents\\work\\document-procesing\n\n"
+    },
+    "Integration Tests": {
+      "status": "unknown",
+      "tests_run": 0,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "duration": 0.8105700016021729,
+      "return_code": 4,
+      "stdout": "",
+      "stderr": "ERROR: usage: __main__.py [options] [file_or_dir] [file_or_dir] [...]\n__main__.py: error: unrecognized arguments: --json-report --json-report-file=C:\\Users\\USUARIO\\Documents\\work\\document-procesing/test_reports/integration_tests_report.json\n  inifile: C:\\Users\\USUARIO\\Documents\\work\\document-procesing\\pytest.ini\n  rootdir: C:\\Users\\USUARIO\\Documents\\work\\document-procesing\n\n"
+    },
+    "Performance Tests": {
+      "status": "unknown",
+      "tests_run": 0,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "duration": 0.8009989261627197,
+      "return_code": 4,
+      "stdout": "",
+      "stderr": "ERROR: usage: __main__.py [options] [file_or_dir] [file_or_dir] [...]\n__main__.py: error: unrecognized arguments: --json-report --json-report-file=C:\\Users\\USUARIO\\Documents\\work\\document-procesing/test_reports/performance_tests_report.json\n  inifile: C:\\Users\\USUARIO\\Documents\\work\\document-procesing\\pytest.ini\n  rootdir: C:\\Users\\USUARIO\\Documents\\work\\document-procesing\n\n"
+    }
+  },
+  "environment": {
+    "python_version": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+    "platform": "win32",
+    "working_directory": "C:\\Users\\USUARIO\\Documents\\work\\document-procesing"
+  }
+}

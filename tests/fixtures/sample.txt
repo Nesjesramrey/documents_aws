@@ -1,0 +1,14 @@
+Sample Text Document
+
+This is a test text file created for unit testing purposes. It contains multiple paragraphs and various types of content to test the TXT processor functionality.
+
+The document includes:
+- Multiple paragraphs
+- Different sentence structures
+- Various punctuation marks!
+- Questions like this one?
+- And other text formatting elements.
+
+This paragraph contains more detailed content to test word counting, character counting, and other text analysis features. The processor should be able to handle different encodings and provide accurate statistics about the document content.
+
+Final paragraph for testing purposes. This ensures we have enough content to test pagination and reading time estimation features of the TXT processor.
